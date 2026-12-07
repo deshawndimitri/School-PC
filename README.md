@@ -1,2 +1,2 @@
-# School-PC
-Programs present in my school pc
+# Python-
+Shifting from java to python and recording my journey 

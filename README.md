@@ -1,2 +1,2 @@
-# Python-
-Shifting from java to python and recording my journey 
+School-PC 
+List of Python Programs present in my school pc
